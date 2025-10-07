@@ -1,0 +1,44 @@
+{
+  "raw_images": {
+    "NanoParticleSEM": 35,
+    "NanoSEM": 35,
+    "total": 70
+  },
+  "interim_images": {
+    "NanoParticleSEM": 35,
+    "NanoSEM": 35,
+    "total": 70
+  },
+  "tiles": {
+    "ok": 1680,
+    "defect": 1260,
+    "total": 2940
+  },
+  "grayscale_stats": {
+    "sample_size": 50,
+    "mean_intensity": {
+      "mean": 126.60626487731933,
+      "std": 6.768786375844569,
+      "min": 114.92987442016602,
+      "max": 139.8952522277832
+    },
+    "std_intensity": {
+      "mean": 25.152991439945268,
+      "std": 1.4043465270516935,
+      "min": 21.319792230103662,
+      "max": 28.06236900912749
+    }
+  },
+  "splits": {
+    "train": 0,
+    "val": 1470,
+    "test": 1470,
+    "train_sources": [],
+    "val_sources": [
+      "NanoSEM"
+    ],
+    "test_sources": [
+      "NanoParticleSEM"
+    ]
+  }
+}
