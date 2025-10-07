@@ -1,0 +1,5 @@
+source,class,count,has_mask
+NanoSEM,ok,840,0
+NanoSEM,defect,630,630
+NanoParticleSEM,ok,840,0
+NanoParticleSEM,defect,630,630
